@@ -30,7 +30,7 @@ export class ProductService {
         return this.http.delete(environment.apiUrl + '/product/' + id, { responseType: 'text' });
     }
 
-    // kew change uodate
+    // kew change uodate2222222
 }
 
 
