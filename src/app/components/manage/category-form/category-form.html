@@ -1,0 +1,29 @@
+<main class="flex min-h-screen flex-col items-center bg-slate-50 px-4 pt-6 sm:px-6 lg:px-8">
+    <section class="w-full max-w-5xl">
+        <div class="text-center">
+            @if(isEdit){
+            <h1 class="text-lg font-bold text-gray-900">Update Category</h1>
+            } @else {
+            <h1 class="text-lg font-bold text-gray-900">Add New Category</h1>
+            }
+        </div>
+        <div class="mt-5 flex justify-center">
+            <div class="w-full max-w-xs">
+                <input matInput type="text" [(ngModel)]="name" name="name"
+                class="h-8 w-full rounded-md border border-slate-300 bg-white px-2.5 text-xs text-slate-900 shadow-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100">
+            </div>
+        </div>
+
+        <div class="mt-4 flex justify-center gap-3">
+            @if(isEdit){
+                <button mat-raised-button color="primary" [disabled]="!name" (click)="update()">
+                    Update
+                </button>
+            } @else {
+                <button mat-raised-button color="primary"[disabled]="!name" (click)="add()">
+                    Add
+                </button>
+            }
+        </div>
+    </section>
+</main>
