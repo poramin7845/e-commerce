@@ -6,7 +6,7 @@
     </a>
 
     <div class="search-box">
-      <input type="text" placeholder="Search products..." (keyup.enter)="onSearch($event)">
+      <input type="text" placeholder="Search products..." [(ngModel)]="serchTerm" (keyup.enter)="onSearch($event)">
       <button type="button" aria-label="Search">
         <i class="icon-search"></i>
       </button>
@@ -32,7 +32,7 @@
   <nav class="category-nav">
     <ul>
       @for (category of categoryList; track $index) {
-      <li (click)="serchCategory(category._id)"><a>{{category.name}}</a></li>
+      <li (click)="serchCategory(category._id)" class="cursor-pointer"><a>{{category.name}}</a></li>
       }
     </ul>
   </nav>
